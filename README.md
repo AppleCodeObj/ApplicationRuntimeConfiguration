@@ -1,5 +1,9 @@
 # ApplicationRuntimeConfiguration
 
-Static CocoaPods module for AccountFlowSDK.
+Swift Package Manager static library for AccountFlowSDK.
 
-Version: 1.0.0
+Add the package URL:
+
+https://github.com/AppleCodeObj/ApplicationRuntimeConfiguration.git
+
+Version: 1.0.1
